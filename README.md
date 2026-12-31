@@ -16,6 +16,7 @@ A curated directory of **free, keyless, zero-login remote MCP servers** over Str
 | **[Svelte Docs](https://svelte.dev)** | `https://mcp.svelte.dev/mcp` | Official Svelte 5 & SvelteKit documentation and autofixer | Streamable HTTP · Read-only docs |
 | **[Semgrep](https://semgrep.dev)** | `https://mcp.semgrep.ai/mcp` | Static analysis & security rule checks | Streamable HTTP |
 | **[Desvela ARD Registry](https://registry.desvela.dev)** | `https://registry.desvela.dev/mcp` | Federated Agentic Resource Discovery (ARD 1.0) search & domain audit | Streamable HTTP · ARD 1.0 |
+| **[AI K-Stock Data](https://aikstockdata.com)** ([repo](https://github.com/na77tech-creator/aikstockdata)) | `https://mcp.aikstockdata.com/mcp` | Korean stock prior-day settled closing prices, DART filings with receipt times, earnings and post-filing price paths for KOSPI, KOSDAQ and KONEX companies | Streamable HTTP · 12 read-only tools (`readOnlyHint: true`, `destructiveHint: false`) · Official MCP Registry `com.aikstockdata/mcp` · SB Co., Ltd. |
 
 ## Verify Endpoints Live (Node 18+, Zero Dependencies)
 
