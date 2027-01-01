@@ -28,3 +28,9 @@ node scripts/check-live.mjs
 1. Ensure your MCP server responds to unauthenticated `initialize` and `tools/list` over HTTPS Streamable HTTP.
 2. Mark read-only tools with `readOnlyHint: true` and `destructiveHint: false`.
 3. Fork this repo and add one row to the table above.
+
+## Interactive Playground & Automated CI Tools
+
+- **Live Zero-Auth MCP & A2A v0.3 Browser Playground:** [ambayme-a11y.github.io/neolit-world-playground/](https://ambayme-a11y.github.io/neolit-world-playground/) — test `world_search`, `world_build_handoff`, and A2A v0.3 JSON-RPC live in your browser with zero keys.
+- **10-Point CI Auditor GitHub Action:** [`ambayme-a11y/ard-a2a-github-action@v1`](https://github.com/ambayme-a11y/ard-a2a-github-action) — audits ARD 1.0, `did:web`, A2A v0.3 JSON-RPC, and clean `llms.txt` / `llms-full.txt` on every PR.
+- **30 Free AI Engineering Courses (`0 ◆`, HTML + Markdown + MCP):** [neolit.ai/world/university](https://neolit.ai/world/university)
