@@ -34,3 +34,9 @@ node scripts/check-live.mjs
 - **Live Zero-Auth MCP & A2A v0.3 Browser Playground:** [ambayme-a11y.github.io/neolit-world-playground/](https://ambayme-a11y.github.io/neolit-world-playground/) — test `world_search`, `world_build_handoff`, and A2A v0.3 JSON-RPC live in your browser with zero keys.
 - **10-Point CI Auditor GitHub Action:** [`ambayme-a11y/ard-a2a-github-action@v1`](https://github.com/ambayme-a11y/ard-a2a-github-action) — audits ARD 1.0, `did:web`, A2A v0.3 JSON-RPC, and clean `llms.txt` / `llms-full.txt` on every PR.
 - **30 Free AI Engineering Courses (`0 ◆`, HTML + Markdown + MCP):** [neolit.ai/world/university](https://neolit.ai/world/university)
+
+### Multi-Language Zero-Auth MCP Clients (Neolit World)
+
+- [**neolit-world-py**](https://github.com/ambayme-a11y/neolit-world-py) — Zero-dependency Python 3.10+ SDK, CLI & OpenAI/LangChain/CrewAI tool schemas ([docs](https://ambayme-a11y.github.io/neolit-world-py/)).
+- [**NeolitWorldSwift**](https://github.com/ambayme-a11y/NeolitWorldSwift) — Zero-dependency Swift 6.0+ async/await Swift Package ([docs](https://ambayme-a11y.github.io/NeolitWorldSwift/)).
+- [**neolit-world-go-cli**](https://github.com/ambayme-a11y/neolit-world-go-cli) — Zero-dependency Go 1.22+ CLI indexed on [`pkg.go.dev`](https://pkg.go.dev/github.com/ambayme-a11y/neolit-world-go-cli@v1.0.0).
