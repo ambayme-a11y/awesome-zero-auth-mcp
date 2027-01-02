@@ -16,6 +16,7 @@ A curated directory of **free, keyless, zero-login remote MCP servers** over Str
 | **[Svelte Docs](https://svelte.dev)** | `https://mcp.svelte.dev/mcp` | Official Svelte 5 & SvelteKit documentation and autofixer | Streamable HTTP · Read-only docs |
 | **[Semgrep](https://semgrep.dev)** | `https://mcp.semgrep.ai/mcp` | Static analysis & security rule checks | Streamable HTTP |
 | **[Desvela ARD Registry](https://registry.desvela.dev)** | `https://registry.desvela.dev/mcp` | Federated Agentic Resource Discovery (ARD 1.0) search & domain audit | Streamable HTTP · ARD 1.0 |
+| **[Altworthy](https://altworthy.com/agents)** | `https://altworthy.com/mcp` | Find alternatives to Big Tech apps and compare ownership, prices and licenses with dated sources | Streamable HTTP · 10 public read-only tools · OAuth for submissions, corrections and status |
 
 ## Verify Endpoints Live (Node 18+, Zero Dependencies)
 
