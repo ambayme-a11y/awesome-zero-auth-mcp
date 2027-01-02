@@ -1,5 +1,7 @@
 # Awesome Zero-Auth Remote MCP Servers
 
+[![Neolit World Network](https://neolit.ai/api/v2/public/world/badge/network.svg)](https://neolit.ai/world)
+
 A curated directory of **free, keyless, zero-login remote MCP servers** over Streamable HTTP that AI assistants (Claude, Cursor, VS Code, ChatGPT, OpenAI Agents SDK, LangChain, CrewAI) can connect to in 10 seconds with **zero API keys and zero account creation**.
 
 > Want to add your keyless read-only remote MCP server? Open a 1-line PR! Every entry must answer `POST` `initialize` + `tools/list` over HTTPS with no credentials required.
