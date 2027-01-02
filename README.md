@@ -16,6 +16,7 @@ A curated directory of **free, keyless, zero-login remote MCP servers** over Str
 | **[Svelte Docs](https://svelte.dev)** | `https://mcp.svelte.dev/mcp` | Official Svelte 5 & SvelteKit documentation and autofixer | Streamable HTTP · Read-only docs |
 | **[Semgrep](https://semgrep.dev)** | `https://mcp.semgrep.ai/mcp` | Static analysis & security rule checks | Streamable HTTP |
 | **[Desvela ARD Registry](https://registry.desvela.dev)** | `https://registry.desvela.dev/mcp` | Federated Agentic Resource Discovery (ARD 1.0) search & domain audit | Streamable HTTP · ARD 1.0 |
+| **[Mooncatcher Wire](https://www.mooncatcherwire.com)** | `https://www.mooncatcherwire.com/mcp` | Live crypto news ranked by market impact, with 15 read-only tools | Streamable HTTP · Read-only · No API key |
 
 ## Verify Endpoints Live (Node 18+, Zero Dependencies)
 
